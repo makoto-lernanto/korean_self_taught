@@ -338,7 +338,8 @@
           let chosen = if at-top != none {
             at-top
           } else {
-            sections.filter(it => it.location().page() < page-num).last()
+            let prev = sections.filter(it => it.location().page() < page-num)
+            if prev.len() > 0 { prev.last() }
           }
           if chosen != none {
             section = if chosen.numbering != none {

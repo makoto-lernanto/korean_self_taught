@@ -17,6 +17,7 @@
 #include "src/main/chapter_1.typ"
 #include "src/main/chapter_2.typ"
 #include "src/main/chapter_3.typ"
+#include "src/main/chapter_4.typ"
 
 #back-matter([
   #bibliography("src/appendix/biblio.yml")

@@ -1,0 +1,11 @@
+{
+    "window.autoDetectColorScheme": true,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorStyle": "block",
+    "editor.overtypeCursorStyle": "underline",
+    "editor.fontFamily": "Cascadia Mono",
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true,
+    "tinymist.preview.invertColors": "auto",
+    "tinymist.projectResolution": "lockDatabase",
+}

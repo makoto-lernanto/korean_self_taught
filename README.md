@@ -25,6 +25,7 @@
 │   │   ├── chapter_1.typ    # 第一章
 │   │   ├── chapter_2.typ    # 第二章
 │   │   ├── chapter_3.typ    # 第三章
+│   │   ├── chapter_4.typ    # 第四章
 |   |   └── ...
 │   └── appendix/
 |       ├── biblio.yml       # 參考文獻
