@@ -1,0 +1,45 @@
+kr-standard-dictionary:
+  type: misc
+  title: 標準國語大辭典
+  author:
+    - name: 國立國語院
+  date: 1999
+  publisher: 國立國語院
+  note: 網址：https://stdict.korean.go.kr/
+
+kr-standard-pronunciation:
+  type: report
+  title: 표준 발음법（標準發音法）
+  author:
+    - name: 國立國語院
+  date: 1988
+  publisher: 大韓民國文化體育觀光部
+  note: 網址：https://korean.go.kr/front/regulation/regulationView.do?regulation_id=3
+
+son-korean-language:
+  type: book
+  title: The Korean Language
+  author:
+    - name: Ho-min Sohn
+  date: 1999
+  publisher: Cambridge University Press
+
+king-yeon-elementary-korean:
+  type: book
+  title: Elementary Korean
+  author:
+    - name: Ross King
+    - name: Jaehoon Yeon
+  date: 2009
+  publisher: Tuttle Publishing
+
+cho-my-korean-1:
+  type: book
+  title: My Korean 1
+  author:
+    - name: Young A Cho
+    - name: In Jung Cho
+    - name: Douglas Ling
+  date: 2015
+  publisher: talkingtokoreans.com
+  url: https://talkingtokoreans.com
